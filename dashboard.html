@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azorte Dashboard</title>
+    <link rel="stylesheet" href="azorte_styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Azorte</h1>
+        </div>
+        <nav>
+            <a href="azorte_index.html">Home</a>
+            <a href="#profile">Profile</a>
+            <a href="#wishlist">Wishlist</a>
+            <a href="#orders">Orders</a>
+        </nav>
+        <div class="user-actions">
+            <button id="logout-btn">Logout</button>
+        </div>
+    </header>
+
+    <main class="dashboard">
+        <aside class="sidebar">
+            <h2>Dashboard Menu</h2>
+            <ul>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#wishlist">Wishlist</a></li>
+                <li><a href="#orders">Order History</a></li>
+                <li><a href="#settings">Settings</a></li>
+            </ul>
+        </aside>
+
+        <section id="profile" class="content">
+            <h2>My Profile</h2>
+            <div class="profile-info">
+                <img src="https://via.placeholder.com/100x100?text=Profile" alt="Profile Picture">
+                <div>
+                    <p><strong>Name:</strong> John Doe</p>
+                    <p><strong>Email:</strong> john@example.com</p>
+                    <p><strong>Phone:</strong> +1 234 567 890</p>
+                    <button>Edit Profile</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="wishlist" class="content">
+            <h2>My Wishlist</h2>
+            <div id="wishlist-items" class="products">
+                <!-- Wishlist items will be populated by JS -->
+            </div>
+        </section>
+
+        <section id="orders" class="content">
+            <h2>Order History</h2>
+            <div class="orders">
+                <div class="order">
+                    <p>Order #12345 - Delivered</p>
+                    <p>Total: $89.97</p>
+                    <button>View Details</button>
+                </div>
+                <div class="order">
+                    <p>Order #12346 - In Transit</p>
+                    <p>Total: $49.99</p>
+                    <button>Track Order</button>
+                </div>
+                <!-- Add more orders -->
+            </div>
+        </section>
+
+        <section id="settings" class="content">
+            <h2>Settings</h2>
+            <form>
+                <label for="notifications">Email Notifications:</label>
+                <input type="checkbox" id="notifications" checked>
+                <br>
+                <label for="theme">Theme:</label>
+                <select id="theme">
+                    <option>Light</option>
+                    <option>Dark</option>
+                </select>
+                <br>
+                <button type="submit">Save Settings</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Azorte Fashion. All rights reserved.</p>
+    </footer>
+
+    <script src="azorte_script.js"></script>
+</body>
+</html>

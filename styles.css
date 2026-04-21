@@ -1,0 +1,190 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Amazon Ember', Arial, sans-serif;
+    background-color: #f3f3f3;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #232f3e;
+    color: white;
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    justify-content: space-between;
+}
+
+.logo h1 {
+    color: #ff9900;
+    font-size: 24px;
+}
+
+.search-bar {
+    display: flex;
+    flex: 1;
+    max-width: 600px;
+    margin: 0 20px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+}
+
+.search-bar button {
+    padding: 8px 16px;
+    background-color: #ff9900;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    color: white;
+    cursor: pointer;
+}
+
+.account {
+    display: flex;
+    gap: 15px;
+}
+
+.account a {
+    color: white;
+    text-decoration: none;
+}
+
+nav {
+    background-color: #37475a;
+    padding: 8px 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+/* Main Content */
+.container {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.dressing-suggestions {
+    width: 250px;
+    margin-right: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.dressing-suggestions h2 {
+    color: #ff9900;
+    margin-bottom: 15px;
+}
+
+.suggestion {
+    margin-bottom: 15px;
+}
+
+.suggestion img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+.suggestion p {
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.main-content {
+    flex: 1;
+}
+
+.hero-slider img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.categories, .products {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.categories h2, .products h2 {
+    color: #232f3e;
+    margin-bottom: 15px;
+}
+
+.category-grid, .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.category, .product {
+    text-align: center;
+    padding: 10px;
+    border-radius: 4px;
+    transition: transform 0.3s;
+}
+
+.category:hover, .product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.category img, .product img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+.product p {
+    margin: 10px 0;
+}
+
+.product span {
+    color: #b12704;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #232f3e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* 2026 Futuristic Touches */
+@keyframes glow {
+    0% { box-shadow: 0 0 5px #ff9900; }
+    50% { box-shadow: 0 0 20px #ff9900; }
+    100% { box-shadow: 0 0 5px #ff9900; }
+}
+
+.search-bar button:hover {
+    animation: glow 1s infinite;
+}
+
+.product:hover {
+    background: linear-gradient(45deg, #f9f9f9, #e0e0e0);
+}
